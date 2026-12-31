@@ -16,4 +16,7 @@ echo "==> Installing autostart desktop entry"
 echo "==> Installing CrashPlan icon"
 "${SCRIPT_DIR}/install-icon.sh"
 
+echo "==> Fixing up distrobox menu entry"
+"${SCRIPT_DIR}/install-menu-entry.sh"
+
 echo "==> Done."
