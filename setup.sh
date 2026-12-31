@@ -13,4 +13,7 @@ echo "==> Installing launcher symlink"
 echo "==> Installing autostart desktop entry"
 "${SCRIPT_DIR}/install-desktop.sh"
 
+echo "==> Installing CrashPlan icon"
+"${SCRIPT_DIR}/install-icon.sh"
+
 echo "==> Done."

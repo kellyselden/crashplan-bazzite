@@ -17,6 +17,17 @@ DESKTOP_PATH="${HOME}/.config/autostart/crashplan.desktop"
 CRASHPLAN_INSTALL_DIR="/usr/local/crashplan"
 
 # ------------------------------------------------------------
+# Icon configuration
+# ------------------------------------------------------------
+
+# Real CrashPlan icon — path inside the container
+CONTAINER_ICON="/usr/local/crashplan/bin/icon_app4.png"
+
+# Icon name used by the host desktop entry; host copies are installed to
+# ~/.local/share/icons/hicolor/<size>/apps/${ICON_NAME}.png (see install-icon.sh)
+ICON_NAME="${CONTAINER_NAME}"
+
+# ------------------------------------------------------------
 # Run a command inside the CrashPlan Distrobox container
 # ------------------------------------------------------------
 run_in_container() {
